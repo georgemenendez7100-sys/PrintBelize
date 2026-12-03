@@ -1,1 +1,10 @@
+body{
+  backgroung-color: white;
+  color: #222222;
+  font-family: Arial, sans-serif;
+}
 
+h1{
+  color: #16843A;
+  font-size: 40 px;
+}
