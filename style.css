@@ -9,6 +9,10 @@ h1{
   font-size: 40 px;
 }
 
+img{
+  heigth:50px;
+  width:35px;
+}
 selector{
   property: value;
 }
