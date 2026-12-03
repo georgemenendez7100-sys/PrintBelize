@@ -14,7 +14,7 @@ selector{
 }
 
 .hero h1 span{
-  color: company green;
+  color: var(--brand-green);
 }
 
 .site-header{
