@@ -1,24 +1,29 @@
-body {
+body 
+{
   background-color: #C6E48B;
   color: #222222;
   font-family: Arial, sans-serif;
 }
 
-h1 {
+h1 
+{
   color: #16843A;
   font-size: 40px;
 }
 
-img {
+img
+{
   height: 350px;
   width: auto; 
 }
 
-.hero h1 span {
+.hero h1 span 
+{
   color: #16843A; 
 }
 
-.site-header {
+.site-header 
+{
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -26,7 +31,8 @@ img {
   background-color: white;
 }
 
-.brand img{
+.brand img
+{
   width: 140px;
   height: 100px;
 }
