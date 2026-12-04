@@ -13,7 +13,7 @@ h1
 
 img
 {
-  height: 450px;
+  height: 550px;
   width: auto; 
 }
 
@@ -27,7 +27,7 @@ img
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 15px 7%;
+  padding: 10px 7%;
   background-color: white;
 }
 
@@ -39,5 +39,5 @@ img
 
 .main-nav{
   display: flex;
-  gap: 25px;
+  gap: 15px;
 }
