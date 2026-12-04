@@ -1,29 +1,25 @@
-body{
-  backgroung-color: white;
+body {
+  background-color: white;
   color: #222222;
   font-family: Arial, sans-serif;
 }
 
-h1{
+h1 {
   color: #16843A;
-  font-size: 40 px;
+  font-size: 40px;
 }
 
 img {
   height: 50px;
-  width: 35px;
+  width: auto; 
 }
 
-selector{
-  property: value;
+.hero h1 span {
+  color: #16843A; 
 }
 
-.hero h1 span{
-  color: var(--brand-green);
-}
-
-.site-header{
-  display:flex;
+.site-header {
+  display: flex;
   align-items: center;
   justify-content: space-between;
 }
